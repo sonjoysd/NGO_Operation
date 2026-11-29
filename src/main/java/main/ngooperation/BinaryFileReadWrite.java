@@ -1,10 +1,10 @@
 package main.ngooperation;
 
+import main.ngooperation.sonjoy_2411704.model_class.NGOApplication;
+
 import javax.imageio.IIOException;
-import java.io.File;
-import java.io.FileOutputStream;
-import java.io.IOException;
-import java.io.ObjectOutputStream;
+import java.io.*;
+import java.util.ArrayList;
 
 public class  BinaryFileReadWrite {
 
@@ -31,5 +31,32 @@ public class  BinaryFileReadWrite {
         } catch (Exception e) {
             System.out.println("Universal Exception while writing the object");
         }
+    }
+
+    public static ArrayList<Object> ReadObject(String fileName){
+        File file = new File(fileName);
+        ArrayList<Object> a = new ArrayList<Object>();
+
+        try{
+            FileInputStream fis = new FileInputStream(file);
+            ObjectInputStream ois = new ObjectInputStream(fis);
+            while(true){
+                try{
+                    Object tempObj = ois.readObject();
+                    a.add(tempObj);
+
+                }catch(Exception e){
+                    e.printStackTrace();
+                    ois.close();
+                    break;
+
+                }
+
+            }
+        } catch (Exception e) {
+            //
+        }
+        return a;
+
     }
 }
