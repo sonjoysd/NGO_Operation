@@ -10,7 +10,7 @@ import java.io.IOException;
 public class HelloApplication extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/shafial_2411827/auditor/Paper_audit_findingView.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/accountOfficer/recordDonorContributionview.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
         stage.setTitle("NGO Operations");
         stage.setScene(scene);
