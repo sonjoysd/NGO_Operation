@@ -8,23 +8,23 @@ public class EmployeeAttendanceController
     @javafx.fxml.FXML
     private Label welcomeLabel;
     @javafx.fxml.FXML
-    private TableColumn employeeNameTC;
-    @javafx.fxml.FXML
-    private ComboBox DepartmentCB;
-    @javafx.fxml.FXML
     private TableView employeeAttendanceTV;
-    @javafx.fxml.FXML
-    private TableColumn statusTC;
     @javafx.fxml.FXML
     private ComboBox attendanceStatusCB;
     @javafx.fxml.FXML
     private DatePicker attendanceDateDP;
     @javafx.fxml.FXML
-    private TableColumn departmentTC;
-    @javafx.fxml.FXML
     private TableColumn attendanceDateTC;
     @javafx.fxml.FXML
-    private ComboBox employeeNameCB;
+    private ComboBox DepartmentAttendanceCB;
+    @javafx.fxml.FXML
+    private TableColumn employeeNameAttendanceTC;
+    @javafx.fxml.FXML
+    private ComboBox employeeNameAttendanceCB;
+    @javafx.fxml.FXML
+    private TableColumn departmentAttendanceTC;
+    @javafx.fxml.FXML
+    private TableColumn statusAttendanceTC;
 
     @javafx.fxml.FXML
     public void initialize() {

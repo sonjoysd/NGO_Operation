@@ -53,20 +53,20 @@
             <Label layoutX="23.0" layoutY="85.0" text="Attendance Date:" />
             <DatePicker fx:id="attendanceDateDP" layoutX="120.0" layoutY="81.0" />
             <Label layoutX="36.0" layoutY="130.0" text="Department:" />
-            <ComboBox fx:id="DepartmentCB" layoutX="120.0" layoutY="126.0" prefWidth="150.0" />
+            <ComboBox fx:id="DepartmentAttendanceCB" layoutX="120.0" layoutY="126.0" prefWidth="150.0" />
             <TableView fx:id="employeeAttendanceTV" layoutX="8.0" layoutY="180.0" prefHeight="200.0" prefWidth="615.0">
               <columns>
-                <TableColumn fx:id="employeeNameTC" prefWidth="136.00006103515625" text="Employee Name" />
+                <TableColumn fx:id="employeeNameAttendanceTC" prefWidth="136.00006103515625" text="Employee Name" />
                 <TableColumn fx:id="attendanceDateTC" prefWidth="182.39996337890625" text="Attendance Date" />
-                  <TableColumn fx:id="departmentTC" prefWidth="141.5999755859375" text="Department" />
-                  <TableColumn fx:id="statusTC" prefWidth="155.20000000000005" text="Status" />
+                  <TableColumn fx:id="departmentAttendanceTC" prefWidth="141.5999755859375" text="Department" />
+                  <TableColumn fx:id="statusAttendanceTC" prefWidth="155.20000000000005" text="Status" />
               </columns>
             </TableView>
             <Label layoutX="24.0" layoutY="41.0" text="Employee Name:" />
             <Label layoutX="329.0" layoutY="41.0" text="Attendance Status:" />
             <ComboBox fx:id="attendanceStatusCB" layoutX="434.0" layoutY="37.0" prefWidth="150.0" />
             <Button layoutX="277.0" layoutY="413.0" mnemonicParsing="false" onAction="#saveAttendanceOA" text="Save Attendance" />
-            <ComboBox fx:id="employeeNameCB" layoutX="120.0" layoutY="37.0" prefWidth="150.0" />
+            <ComboBox fx:id="employeeNameAttendanceCB" layoutX="120.0" layoutY="37.0" prefWidth="150.0" />
          </children>
       </AnchorPane>
    </center>
