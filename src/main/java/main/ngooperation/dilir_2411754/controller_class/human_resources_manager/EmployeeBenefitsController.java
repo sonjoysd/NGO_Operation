@@ -15,13 +15,13 @@ public class EmployeeBenefitsController
     @javafx.fxml.FXML
     private TableView benefitTV;
     @javafx.fxml.FXML
-    private TableColumn dateTC;
-    @javafx.fxml.FXML
     private DatePicker dateBenefitDP;
     @javafx.fxml.FXML
     private TableColumn employeeNameBenefitTC;
     @javafx.fxml.FXML
     private ComboBox benefitPackageCB;
+    @javafx.fxml.FXML
+    private TableColumn dateBenefitTC;
 
     @javafx.fxml.FXML
     public void initialize() {
