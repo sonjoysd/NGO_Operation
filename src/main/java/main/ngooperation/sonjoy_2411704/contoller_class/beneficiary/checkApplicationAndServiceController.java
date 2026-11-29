@@ -48,10 +48,10 @@ public class checkApplicationAndServiceController
         programCB.getItems().addAll("Education Support Program","Health Support Program","Housing Support Program","Woman Empowerment Program");
         statusFilterCB.getItems().addAll("Pending","Approved","Reject");
 
-        applicationIdTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,Integer>("applicationId"));
+        applicationIdTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,Integer>("applicationID"));
         statusTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,String>("status"));
-        programTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,String>("program"));
-        dateTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,LocalDate>("date"));
+        programTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,String>("programType"));
+        dateTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,LocalDate>("requestDate"));
     }
 
 
@@ -59,24 +59,27 @@ public class checkApplicationAndServiceController
     @javafx.fxml.FXML
     public void searchOnAction(ActionEvent actionEvent) {
 
-        try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/updatePersonalAndHouseholdInformationview.fxml"));
-            Scene scene = new Scene(fxmlLoader.load());
-            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            stage.setTitle("");
-            stage.setScene(scene);
-            stage.show();
-
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
+//        try {
+//            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/updatePersonalAndHouseholdInformationview.fxml"));
+//            Scene scene = new Scene(fxmlLoader.load());
+//            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+//            stage.setTitle("");
+//            stage.setScene(scene);
+//            stage.show();
+//
+//        } catch (Exception e) {
+//            e.printStackTrace();
+//        }
 
         readList = BinaryFileReadWrite.ReadObject("NGOApplication.bin");
         System.out.println(readList);
 
-        /*for(Object i:readList ){
-            tableview.getItems().add((NGOApplication) i);
-        }*/
+        for(Object i:readList){
+            if(i instanceof NGOApplication n){
+                tableview.getItems().add(n);
+            }
+
+        }
 
     }
 

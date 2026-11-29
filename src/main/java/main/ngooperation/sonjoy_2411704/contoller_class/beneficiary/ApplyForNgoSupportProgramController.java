@@ -106,17 +106,7 @@ public class ApplyForNgoSupportProgramController
     @javafx.fxml.FXML
     public void submitOnAction(ActionEvent actionEvent) {
 
-        try {
-            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/submitFeedbackAboutServiceview.fxml"));
-            Scene scene = new Scene(fxmlLoader.load());
-            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
-            stage.setTitle("");
-            stage.setScene(scene);
-            stage.show();
 
-        } catch (Exception e) {
-            e.printStackTrace();
-        }
 
         NGOApplication newApplication= new NGOApplication(
                 Integer.parseInt(beneficiaryIdTF.getText()),
