@@ -1,14 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="CONTROLLER_NAME"
-            prefHeight="400.0" prefWidth="600.0">
-
-</AnchorPane>
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="650.0" minWidth="900.0" prefHeight="650.0" prefWidth="900.0" style="-fx-background-color: #fefefe;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.ngooperation.dilir_2411754.controller_class.human_resources_manager.EmployeeBenefitsController">
+   <top>
+      <VBox alignment="CENTER_LEFT" style="-fx-background-color: #3D4000; -fx-padding: 20px; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);" BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Employee Benefits Dashboard" textFill="#fefefe">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label text="Welcome Here!" textFill="#F0F347">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </top>
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="560.0" prefWidth="263.0" spacing="15.0" style="-fx-background-color: #3D4000; -fx-padding: 20px;" BorderPane.alignment="CENTER">
+         <children>
+            <Button maxWidth="Infinity" onAction="#recruitEmployeesButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Recruit Employees" />
+            <Button maxWidth="Infinity" onAction="#onboardEmployeesButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Onboard Employees" />
+            <Button maxWidth="Infinity" onAction="#manageEmployeeAttendanceButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Manage Employee Attendance" />
+            <Button maxWidth="Infinity" onAction="#manageEmployeeLeaveButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Manage Employee Leave" />
+            <Button maxWidth="Infinity" onAction="#manageEmployeeBenefitsButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Manage Employee Benefits" />
+            <Button maxWidth="Infinity" onAction="#organizeStaffTrainingButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Organize Staff Training" />
+            <Button maxWidth="Infinity" onAction="#evaluateEmployeePerformanceButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Evaluate Employee Performance" />
+            <Button maxWidth="Infinity" onAction="#processEmployeeDeparturesButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Process Employee Departures" />
+         </children>
+         <BorderPane.margin>
+            <Insets right="5.0" />
+         </BorderPane.margin>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button layoutX="406.0" layoutY="84.0" mnemonicParsing="false" onAction="#employeeBenefitsButtonOA" text="Employee Benefits" />
+            <Label layoutX="38.0" layoutY="36.0" text="Employee Name:" />
+            <ComboBox fx:id="employeeNameBenefitCB" layoutX="137.0" layoutY="32.0" prefWidth="150.0" />
+            <ComboBox fx:id="benefitPackageCB" layoutX="137.0" layoutY="84.0" prefWidth="150.0" />
+            <Label layoutX="36.0" layoutY="88.0" text=" Benefit Package: " />
+            <Button layoutX="259.0" layoutY="390.0" mnemonicParsing="false" onAction="#assignBenefitButtonOA" text="Assign Benefit" />
+            <TableView fx:id="benefitTV" layoutX="2.0" layoutY="161.0" prefHeight="200.0" prefWidth="626.0">
+              <columns>
+                <TableColumn fx:id="employeeNameBenefitTC" prefWidth="212.0" text="Employee Name" />
+                <TableColumn fx:id="benefitPackageTC" prefWidth="202.39996337890625" text=" Benefit Package " />
+                  <TableColumn fx:id="dateTC" prefWidth="202.39996337890625" text="Date" />
+              </columns>
+            </TableView>
+            <Label fx:id="confirmationBenefitLabel" alignment="CENTER" layoutX="215.0" layoutY="440.0" prefHeight="46.0" prefWidth="184.0" text="Confirmation Message Here" textFill="#143e0d" />
+            <Label layoutX="335.0" layoutY="36.0" text="Date:" />
+            <DatePicker fx:id="dateBenefitDP" layoutX="367.0" layoutY="32.0" />
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
