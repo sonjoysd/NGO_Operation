@@ -6,7 +6,7 @@ import javax.imageio.IIOException;
 import java.io.*;
 import java.util.ArrayList;
 
-public class BinaryFileReadWrite {
+public class  BinaryFileReadWrite {
 
     public static void WriteObject(String fileName, Object obj){
         ObjectOutputStream oos = null;

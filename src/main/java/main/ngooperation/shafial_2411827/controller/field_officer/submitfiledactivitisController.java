@@ -44,6 +44,13 @@ public class submitfiledactivitisController
     @javafx.fxml.FXML
     private TextArea resultLabel;
 
+    public void checkEmpty(){
+        if(ProjectCB.getItems().isEmpty() || ReportTypeCB.getItems().isEmpty() || ServicesAreaCB.getItems().isEmpty()){
+            System.out.println("empty");
+        }
+
+    }
+
     ArrayList<FieldActivities> activityList;
 
     @javafx.fxml.FXML
@@ -65,6 +72,8 @@ public class submitfiledactivitisController
 
     @javafx.fxml.FXML
     public void SubmitOnAction(ActionEvent actionEvent) {
+
+        checkEmpty();
 
         FieldActivities newActivity= new FieldActivities(
                 ProjectCB.getValue(),
