@@ -6,6 +6,9 @@ import javafx.scene.text.Text;
 
 public class paperauditController
 {
+
+
+    String ScheduleBinFile = "ProjectSchedules.bin";
     @javafx.fxml.FXML
     private CheckBox IncludeRecomdetionCm;
     @javafx.fxml.FXML
