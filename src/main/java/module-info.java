@@ -16,6 +16,8 @@ module NGO.Operation {
     opens main.ngooperation.mamun_2430986.Controller.ProjectCoordinator to javafx.fxml;
     opens main.ngooperation.mamun_2430986.Model.User to javafx.base;
     opens main.ngooperation.mamun_2430986.Model.NonUser to javafx.base;
+    opens main.ngooperation.dilir_2411754.controller_class.human_resources_manager to javafx.fxml;
+    opens main.ngooperation.dilir_2411754.model_class to javafx.base;
 
     exports main.ngooperation;
 }
