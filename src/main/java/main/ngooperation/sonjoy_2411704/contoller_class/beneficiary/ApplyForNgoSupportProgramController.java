@@ -1,17 +1,17 @@
 package main.ngooperation.sonjoy_2411704.contoller_class.beneficiary;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
 import javafx.scene.control.ComboBox;
 import javafx.scene.control.DatePicker;
 import javafx.scene.control.TextField;
 import javafx.scene.control.Alert;
-import javafx.scene.control.ComboBox;
-import javafx.scene.control.DatePicker;
-import javafx.scene.control.TextField;
+import javafx.stage.Stage;
 import main.ngooperation.BinaryFileReadWrite;
+import main.ngooperation.HelloApplication;
 import main.ngooperation.sonjoy_2411704.model_class.NGOApplication;
-
-import java.io.*;
 
 public class ApplyForNgoSupportProgramController
 {
@@ -42,18 +42,32 @@ public class ApplyForNgoSupportProgramController
 
     @javafx.fxml.FXML
     public void checkApplicationAndServiceOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/checkApplicationAndServiceview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void skillDevelopmentProgramOnAction(ActionEvent actionEvent) {
+
     }
 
     @javafx.fxml.FXML
     public void materialAssistanceOnAction(ActionEvent actionEvent) {
+
     }
 
     @javafx.fxml.FXML
     public void updateInformationOnAction(ActionEvent actionEvent) {
+
     }
 
     @javafx.fxml.FXML
@@ -70,7 +84,6 @@ public class ApplyForNgoSupportProgramController
         );
 
         BinaryFileReadWrite.WriteObject("NGOApplication.bin",newApplication );
-        System.out.println("Bin file created");
 
 
 

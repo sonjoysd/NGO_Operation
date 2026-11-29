@@ -39,9 +39,9 @@ public class LoginController {
 
         String fxmlPath = "";
         if (selectedUser.equals("Beneficiary")) {
-            fxmlPath = "/main/ngooperation/sonjoy_2411704/beneficiary/beneficiary.view.fxml";
+            fxmlPath = "/main/ngooperation/sonjoy_2411704/beneficiary/beneficiaryview.fxml";
         } else if (selectedUser.equals("Account Officer")) {
-            fxmlPath = "/main/ngooperation/sonjoy_2411704/accountOfficer/accountOfficer.view.fxml";
+            fxmlPath = "/main/ngooperation/sonjoy_2411704/accountOfficer/accountOfficerview.fxml";
         } else if (selectedUser.equals("Executive Director")) {
             fxmlPath = "/main/ngooperation/mamun_2430986/ExecutiveDirector/ExecutiveDirectorView.fxml";
         } else if (selectedUser.equals("Project Coordinator")) {
