@@ -59,7 +59,7 @@
               <columns>
                 <TableColumn fx:id="employeeNameBenefitTC" prefWidth="212.0" text="Employee Name" />
                 <TableColumn fx:id="benefitPackageTC" prefWidth="202.39996337890625" text=" Benefit Package " />
-                  <TableColumn fx:id="dateTC" prefWidth="202.39996337890625" text="Date" />
+                  <TableColumn fx:id="dateBenefitTC" prefWidth="202.39996337890625" text="Date" />
               </columns>
             </TableView>
             <Label fx:id="confirmationBenefitLabel" alignment="CENTER" layoutX="215.0" layoutY="440.0" prefHeight="46.0" prefWidth="184.0" text="Confirmation Message Here" textFill="#143e0d" />
