@@ -6,7 +6,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.io.ObjectOutputStream;
 
-public class BinaryFileReadWrite {
+public class  BinaryFileReadWrite {
 
     public static void WriteObject(String fileName, Object obj){
         ObjectOutputStream oos = null;
