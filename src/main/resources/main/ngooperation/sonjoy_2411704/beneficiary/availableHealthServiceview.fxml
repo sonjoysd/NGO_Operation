@@ -8,17 +8,16 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.shape.Line?>
 
-git
 <AnchorPane prefHeight="454.0" prefWidth="635.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.ngooperation.sonjoy_2411704.contoller_class.beneficiary.availableHealthServiceController">
    <children>
-      <Button layoutX="-2.0" layoutY="23.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Apply for NGO Support Program" />
-      <Button layoutX="-2.0" layoutY="73.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Update Personal &amp; Household Information" />
-      <Button layoutX="-2.0" layoutY="123.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Check Application &amp; Service Status" />
-      <Button layoutX="-1.0" layoutY="173.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Material Assistance" />
-      <Button layoutX="-1.0" layoutY="224.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Enroll in Skills Development Program" />
-      <Button layoutX="-1.0" layoutY="274.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Community Services" />
-      <Button layoutX="-1.0" layoutY="324.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Submit Service Feedback" />
-      <Button layoutY="374.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Report NGO Service Delivery Problem" />
+      <Button layoutX="-2.0" layoutY="23.0" mnemonicParsing="false" onAction="#applyNgoProgramOnAction" prefHeight="46.0" prefWidth="250.0" text="Apply for NGO Support Program" />
+      <Button layoutX="-2.0" layoutY="73.0" mnemonicParsing="false" onAction="#updateInformationOnAction" prefHeight="46.0" prefWidth="250.0" text="Update Personal &amp; Household Information" />
+      <Button layoutX="-2.0" layoutY="123.0" mnemonicParsing="false" onAction="#checkApplicationAndServiceOnAction" prefHeight="46.0" prefWidth="250.0" text="Check Application &amp; Service Status" />
+      <Button layoutX="-1.0" layoutY="173.0" mnemonicParsing="false" onAction="#materialAssistanceOnAction" prefHeight="46.0" prefWidth="250.0" text="Material Assistance" />
+      <Button layoutX="-1.0" layoutY="224.0" mnemonicParsing="false" onAction="#skillDevelopmentProgramOnAction" prefHeight="46.0" prefWidth="250.0" text="Enroll in Skills Development Program" />
+      <Button layoutX="-1.0" layoutY="274.0" mnemonicParsing="false" onAction="#communityServiceOnAction" prefHeight="46.0" prefWidth="250.0" text="Community Services" />
+      <Button layoutX="-1.0" layoutY="324.0" mnemonicParsing="false" onAction="#submitServiceFeedbackOnAction" prefHeight="46.0" prefWidth="250.0" text="Submit Service Feedback" />
+      <Button layoutY="374.0" mnemonicParsing="false" onAction="#reportNgoServiceProblemOnAction" prefHeight="46.0" prefWidth="250.0" text="Report NGO Service Delivery Problem" />
       <Line endX="-136.60000610351562" endY="322.0" layoutX="389.0" layoutY="146.0" startX="-136.59999084472656" startY="-143.1999969482422" />
       <Label layoutX="379.0" layoutY="14.0" prefHeight="26.0" prefWidth="136.0" style="-fx-background-color: aqua;" text="Available Health Service" textFill="#e11010" />
       <ComboBox layoutX="263.0" layoutY="57.0" prefWidth="150.0" promptText="Service Catagory" />
