@@ -31,6 +31,15 @@ public class ApplyForNgoSupportProgramController
     private TextField applicationIdTF;
     Alert a;
     Alert b;
+
+    public void emptyCheck(){
+        if(beneficiaryIdTF.getText().isEmpty() || phoneNumTF.getText().isEmpty() || beneficiaryNameTF.getText().isEmpty() ||
+            programTypeCB.getItems().isEmpty() || applicationIdTF.getText().isEmpty()){
+
+            a.setContentText("Empty");
+        }
+    }
+
     @javafx.fxml.FXML
     public void initialize() {
         a = new Alert(Alert.AlertType.INFORMATION);
@@ -106,6 +115,7 @@ public class ApplyForNgoSupportProgramController
     @javafx.fxml.FXML
     public void submitOnAction(ActionEvent actionEvent) {
 
+        emptyCheck();
 
 
         NGOApplication newApplication= new NGOApplication(
