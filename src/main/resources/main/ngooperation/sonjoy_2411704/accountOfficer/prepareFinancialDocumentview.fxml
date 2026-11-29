@@ -9,30 +9,29 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.shape.Line?>
 
-
 <AnchorPane prefHeight="453.0" prefWidth="623.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.ngooperation.sonjoy_2411704.contoller_class.account_officer.PrepareFinancialDocumentController">
    <children>
       <Label layoutX="352.0" layoutY="5.0" prefHeight="31.0" prefWidth="180.0" style="-fx-background-color: aqua;" text="  Financial Document Dashboard" textFill="#d11313" />
-      <Button layoutX="8.0" layoutY="56.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Record and verify NGO expenses" />
-      <Button layoutX="8.0" layoutY="106.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Process authorized project and operational payments" />
-      <Button layoutX="8.0" layoutY="156.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Record and reconcile donor contributions" />
-      <Button layoutX="9.0" layoutY="206.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Monitor project budgets and expenditures" />
-      <Button layoutX="9.0" layoutY="257.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Prepare periodic financial statements and reports" />
-      <Button layoutX="9.0" layoutY="307.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Review staff and field expense claims" />
-      <Button layoutX="8.0" layoutY="356.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Maintain financial transaction records" />
-      <Button layoutX="9.0" layoutY="406.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Prepare financial documents for audit" />
-      <Line endX="-135.20001220703125" endY="318.9999694824219" layoutX="397.0" layoutY="173.0" startX="-135.19998168945312" startY="-169.0" />
+      <Button layoutX="-1.0" layoutY="35.0" mnemonicParsing="false" onAction="#recordAndVerifyExpensesOnAction" prefHeight="46.0" prefWidth="250.0" text="Record and verify NGO expenses" />
+      <Button layoutX="-1.0" layoutY="85.0" mnemonicParsing="false" onAction="#authorizedProjectOnAction" prefHeight="46.0" prefWidth="250.0" text="Process authorized project and operational payments" />
+      <Button layoutX="-1.0" layoutY="135.0" mnemonicParsing="false" onAction="#donorContributionOnAction" prefHeight="46.0" prefWidth="250.0" text="Record and reconcile donor contributions" />
+      <Button layoutY="185.0" mnemonicParsing="false" onAction="#monitorProjectBudgetsOnAction" prefHeight="46.0" prefWidth="250.0" text="Monitor project budgets and expenditures" />
+      <Button layoutY="236.0" mnemonicParsing="false" onAction="#financialStatementOnAction" prefHeight="46.0" prefWidth="250.0" text="Prepare periodic financial statements and reports" />
+      <Button layoutY="286.0" mnemonicParsing="false" onAction="#reviewExpensesOnAction" prefHeight="46.0" prefWidth="250.0" text="Review staff and field expense claims" />
+      <Button layoutX="-1.0" layoutY="335.0" mnemonicParsing="false" onAction="#transactionRecordOnAction" prefHeight="46.0" prefWidth="250.0" text="Maintain financial transaction records" />
+      <Button layoutY="385.0" mnemonicParsing="false" onAction="#financialDocumentOnAction" prefHeight="46.0" prefWidth="250.0" text="Prepare financial documents for audit" />
+      <Line endX="-135.20001220703125" endY="318.9999694824219" layoutX="387.0" layoutY="173.0" startX="-135.19998168945312" startY="-169.0" />
       <ComboBox layoutX="277.0" layoutY="44.0" prefWidth="150.0" promptText="Project" />
       <TextField layoutX="352.0" layoutY="75.0" />
       <Label layoutX="284.0" layoutY="79.0" text="Start Date:" />
       <TextField layoutX="352.0" layoutY="104.0" />
       <Label layoutX="284.0" layoutY="108.0" text="End Date:" />
-      <TableView layoutX="264.0" layoutY="169.0" prefHeight="200.0" prefWidth="357.0">
+      <TableView layoutX="255.0" layoutY="169.0" prefHeight="200.0" prefWidth="367.0">
         <columns>
           <TableColumn prefWidth="85.60003662109375" text="Document ID " />
           <TableColumn prefWidth="107.20001220703125" text="Document Type" />
             <TableColumn prefWidth="93.5999755859375" text="Transaction Id" />
-            <TableColumn prefWidth="68.80001220703127" text="Date" />
+            <TableColumn prefWidth="78.40001220703124" text="Date" />
         </columns>
       </TableView>
       <Button layoutX="326.0" layoutY="379.0" mnemonicParsing="false" text="Search" />

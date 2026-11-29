@@ -8,7 +8,6 @@
 <?import javafx.scene.layout.AnchorPane?>
 <?import javafx.scene.shape.Line?>
 
-
 <AnchorPane prefHeight="342.0" prefWidth="644.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.ngooperation.sonjoy_2411704.contoller_class.account_officer.recordAndVerifyNgoExpences">
    <children>
       <Label layoutX="322.0" layoutY="8.0" prefHeight="46.0" prefWidth="265.0" style="-fx-background-color: aqua;" text="             Verify NGO Expences Dashboard" textFill="#d11313" />
@@ -25,13 +24,13 @@
       <TextField layoutX="348.0" layoutY="232.0" />
       <ComboBox layoutX="273.0" layoutY="264.0" prefWidth="150.0" promptText="Transaction Method" />
       <Button layoutX="409.0" layoutY="311.0" mnemonicParsing="false" text="Verify" />
-      <Button layoutX="-2.0" layoutY="26.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Record and verify NGO expenses" />
-      <Button layoutX="-2.0" layoutY="76.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Process authorized project and operational payments" />
-      <Button layoutX="-2.0" layoutY="126.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Record and reconcile donor contributions" />
-      <Button layoutX="-1.0" layoutY="176.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Monitor project budgets and expenditures" />
-      <Button layoutX="-1.0" layoutY="227.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Prepare periodic financial statements and reports" />
-      <Button layoutX="-1.0" layoutY="277.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Review staff and field expense claims" />
-      <Button layoutX="-2.0" layoutY="326.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Maintain financial transaction records" />
-      <Button layoutX="-1.0" layoutY="376.0" mnemonicParsing="false" prefHeight="46.0" prefWidth="250.0" text="Prepare financial documents for audit" />
+      <Button layoutX="-2.0" layoutY="26.0" mnemonicParsing="false" onAction="#recordAndVerifyExpensesOnAction" prefHeight="46.0" prefWidth="250.0" text="Record and verify NGO expenses" />
+      <Button layoutX="-2.0" layoutY="76.0" mnemonicParsing="false" onAction="#authorizedProjectOnAction" prefHeight="46.0" prefWidth="250.0" text="Process authorized project and operational payments" />
+      <Button layoutX="-2.0" layoutY="126.0" mnemonicParsing="false" onAction="#donorContributionOnAction" prefHeight="46.0" prefWidth="250.0" text="Record and reconcile donor contributions" />
+      <Button layoutX="-1.0" layoutY="176.0" mnemonicParsing="false" onAction="#monitorProjectBudgetsOnAction" prefHeight="46.0" prefWidth="250.0" text="Monitor project budgets and expenditures" />
+      <Button layoutX="-1.0" layoutY="227.0" mnemonicParsing="false" onAction="#financialStatementOnAction" prefHeight="46.0" prefWidth="250.0" text="Prepare periodic financial statements and reports" />
+      <Button layoutX="-1.0" layoutY="277.0" mnemonicParsing="false" onAction="#reviewExpensesOnAction" prefHeight="46.0" prefWidth="250.0" text="Review staff and field expense claims" />
+      <Button layoutX="-2.0" layoutY="326.0" mnemonicParsing="false" onAction="#transactionRecordOnAction" prefHeight="46.0" prefWidth="250.0" text="Maintain financial transaction records" />
+      <Button layoutX="-1.0" layoutY="376.0" mnemonicParsing="false" onAction="#financialDocumentOnAction" prefHeight="46.0" prefWidth="250.0" text="Prepare financial documents for audit" />
    </children>
 </AnchorPane>

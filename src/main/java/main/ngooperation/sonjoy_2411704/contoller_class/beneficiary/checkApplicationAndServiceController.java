@@ -1,9 +1,14 @@
 package main.ngooperation.sonjoy_2411704.contoller_class.beneficiary;
 
 import javafx.event.ActionEvent;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Node;
+import javafx.scene.Scene;
 import javafx.scene.control.*;
 import javafx.scene.control.cell.PropertyValueFactory;
+import javafx.stage.Stage;
 import main.ngooperation.BinaryFileReadWrite;
+import main.ngooperation.HelloApplication;
 import main.ngooperation.sonjoy_2411704.model_class.Beneficiary;
 import main.ngooperation.sonjoy_2411704.model_class.NGOApplication;
 
@@ -43,53 +48,148 @@ public class checkApplicationAndServiceController
         programCB.getItems().addAll("Education Support Program","Health Support Program","Housing Support Program","Woman Empowerment Program");
         statusFilterCB.getItems().addAll("Pending","Approved","Reject");
 
-        applicationIdTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,Integer>("applicationId"));
+        applicationIdTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,Integer>("applicationID"));
         statusTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,String>("status"));
-        programTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,String>("program"));
-        dateTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,LocalDate>("date"));
+        programTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,String>("programType"));
+        dateTable.setCellValueFactory(new PropertyValueFactory<NGOApplication,LocalDate>("requestDate"));
     }
 
 
 
     @javafx.fxml.FXML
     public void searchOnAction(ActionEvent actionEvent) {
-        readList = BinaryFileReadWrite.ReadObject("NGOApplication.bin");
 
-        /*for(Object i:readList ){
-            tableview.getItems().add((NGOApplication) i);
-        }*/
+//        try {
+//            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/updatePersonalAndHouseholdInformationview.fxml"));
+//            Scene scene = new Scene(fxmlLoader.load());
+//            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+//            stage.setTitle("");
+//            stage.setScene(scene);
+//            stage.show();
+//
+//        } catch (Exception e) {
+//            e.printStackTrace();
+//        }
+
+        readList = BinaryFileReadWrite.ReadObject("NGOApplication.bin");
+        System.out.println(readList);
+
+        for(Object i:readList){
+            if(i instanceof NGOApplication n){
+                tableview.getItems().add(n);
+            }
+
+        }
 
     }
 
     @javafx.fxml.FXML
     public void checkApplicationAndServiceOnAction(ActionEvent actionEvent) {
+
     }
 
     @javafx.fxml.FXML
     public void skillDevelopmentProgramOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/enrollSkillDevelopmentProgramview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void materialAssistanceOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/receiveAssistanceview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void updateInformationOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/updatePersonalAndHouseholdInformationview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void communityServiceOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/availableHealthServiceview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void reportNgoServiceProblemOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/reportProblemview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void submitServiceFeedbackOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/submitFeedbackAboutServiceview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 
     @javafx.fxml.FXML
     public void applyNgoProgramOnAction(ActionEvent actionEvent) {
+        try {
+            FXMLLoader fxmlLoader = new FXMLLoader(HelloApplication.class.getResource("/main/ngooperation/sonjoy_2411704/beneficiary/applyForNgoSupportProgramview.fxml"));
+            Scene scene = new Scene(fxmlLoader.load());
+            Stage stage = (Stage) ((Node) actionEvent.getSource()).getScene().getWindow();
+            stage.setTitle("");
+            stage.setScene(scene);
+            stage.show();
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
     }
 }

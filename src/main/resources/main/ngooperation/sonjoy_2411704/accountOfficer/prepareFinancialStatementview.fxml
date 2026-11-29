@@ -19,7 +19,7 @@
       <Button layoutX="-2.0" layoutY="336.0" mnemonicParsing="false" onAction="#transactionRecordOnAction" prefHeight="46.0" prefWidth="250.0" text="Maintain financial transaction records" />
       <Button layoutX="-1.0" layoutY="386.0" mnemonicParsing="false" onAction="#financialDocumentOnAction" prefHeight="46.0" prefWidth="250.0" text="Prepare financial documents for audit" />
       <Line endX="-135.20001220703125" endY="318.9999694824219" layoutX="387.0" layoutY="159.0" startX="-135.20001220703125" startY="-159.0" />
-      <ComboBox fx:id="rrequestTypeCB" layoutX="269.0" layoutY="47.0" prefWidth="150.0" promptText="Request Type" />
+      <ComboBox fx:id="requestTypeCB" layoutX="269.0" layoutY="47.0" prefWidth="150.0" promptText="Request Type" />
       <DatePicker fx:id="startDateDP" layoutX="331.0" layoutY="123.0" />
       <Label layoutX="269.0" layoutY="127.0" text="Start Date:" />
       <ComboBox fx:id="projectCB" layoutX="269.0" layoutY="79.0" prefWidth="150.0" promptText="Project" />
