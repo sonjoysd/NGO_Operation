@@ -41,11 +41,4 @@ public class HRManagerController
     public void processEmployeeDeparturesButtonOA(ActionEvent actionEvent) {
     }
 
-    @Deprecated
-    public void employeeBenefitsButtonOA(ActionEvent actionEvent) {
-    }
-
-    @Deprecated
-    public void assignBenefitButtonOA(ActionEvent actionEvent) {
-    }
 }

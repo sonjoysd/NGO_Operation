@@ -1,14 +1,56 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
-<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="main.ngooperation.dilir_2411754.controller_class.project_manager.ProjectManagerController"
-            prefHeight="400.0" prefWidth="600.0">
-
-</AnchorPane>
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="650.0" minWidth="900.0" prefHeight="650.0" prefWidth="900.0" style="-fx-background-color: #fefefe;" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="main.ngooperation.dilir_2411754.controller_class.project_manager.ProjectManagerController">
+   <top>
+      <VBox alignment="CENTER_LEFT" style="-fx-background-color: #3D4000; -fx-padding: 20px; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.3), 10, 0, 0, 5);" BorderPane.alignment="CENTER">
+         <children>
+            <Label text="Project Manager Dashboard" textFill="#fefefe">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Label>
+            <Label text="Welcome Here!" textFill="#F0F347">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+         </children>
+      </VBox>
+   </top>
+   <left>
+      <VBox alignment="TOP_CENTER" prefHeight="560.0" prefWidth="263.0" spacing="15.0" style="-fx-background-color: #3D4000; -fx-padding: 20px;" BorderPane.alignment="CENTER">
+         <children>
+            <Button maxWidth="Infinity" onAction="#createNGOprojectsButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Create NGO projects" />
+            <Button maxWidth="Infinity" onAction="#scheduleProjectWorkplansButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text=" Schedule Project Workplans" />
+            <Button maxWidth="Infinity" onAction="#assignProjectResponsibilitiesButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text=" Assign Project Responsibilities" />
+            <Button maxWidth="Infinity" onAction="#allocateProjectResourcesButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text=" Allocate Project Resources" />
+            <Button maxWidth="Infinity" onAction="#monitorProjectProgressButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Monitor Project Progress" />
+            <Button maxWidth="Infinity" onAction="#manageProjectRisksButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text=" Manage Project Risks" />
+            <Button maxWidth="Infinity" onAction="#approveProjectScopeAdjustmentsButtonOA" prefHeight="46.0" prefWidth="240.0" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Approve Project Scope Adjustments " />
+            <Button maxWidth="Infinity" onAction="#closeCompletedProjectsButtonOA" style="-fx-background-color: #EBB591; -fx-text-fill: #4A2106; -fx-font-weight: bold; -fx-padding: 10px 15px; -fx-background-radius: 8px; -fx-cursor: hand; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.2), 5, 0, 0, 3); -fx-pref-height: 45px;" text="Close Completed Projects" />
+         </children>
+         <BorderPane.margin>
+            <Insets right="5.0" />
+         </BorderPane.margin>
+      </VBox>
+   </left>
+   <center>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+         <children>
+            <Label alignment="CENTER" layoutX="166.0" layoutY="56.0" prefHeight="54.0" prefWidth="298.0" text="Select a navigation item to view content" textFill="#114e26">
+               <font>
+                  <Font size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </AnchorPane>
+   </center>
+</BorderPane>
